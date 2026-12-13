@@ -22,7 +22,7 @@
 
 ### تنزيل Android 1.1.0
 
-- [تنزيل APK للإصدارات 64 بت](releases/v1.1.0/REDOUANE-EL-MOUKHTATIFI-1.1.0-android.2_10.apk)
+- [تنزيل APK للإصدارات 64 بت](https://github.com/redouanee951-oss/redouane-el-moukhtatifi/raw/refs/heads/main/releases/v1.1.0/REDOUANE-EL-MOUKHTATIFI-1.1.0-android.2_10.apk)
 - [تحقق SHA-256](releases/v1.1.0/SHA256SUMS.txt)
 - الإصدار: `1.1.0-android.2`
 - رمز الإصدار: `11002`
