@@ -2,7 +2,7 @@
   <img src="agent/web/assets/brand.svg" alt="" width="74" />
   <h1>REDOUANE EL MOUKHTATIFI</h1>
   <p dir="rtl"><strong>وكيل ذكاء اصطناعي يدير المهام والأدوات بإذن المستخدم، محليًا أو عبر مزوّد متوافق.</strong></p>
-  <p>Redouane El Moukhtatifi · Founder &amp; Developer · v1.0.1 · MIT</p>
+  <p>Redouane El Moukhtatifi · Founder &amp; Developer · v1.1.0 · MIT</p>
   <p>Python 3.11+ &nbsp; / &nbsp; FastAPI &nbsp; / &nbsp; SQLite &nbsp; / &nbsp; Ollama &nbsp; / &nbsp; OpenAI-compatible</p>
 </div>
 
@@ -17,6 +17,17 @@
 ### تطبيق Android
 
 توجد [نسخة Android مستقلة](android/README.md) تشغّل محرّك الوكيل وSQLite على الهاتف نفسه دون تشغيل خادم حاسوب. تدعم Android 8.0 فأحدث بنظام 64 بت (`arm64-v8a` و`x86_64`). لا تتضمن نموذجًا لغويًا أو مفتاح API. للمحادثة الحرّة اربط مزوّدك في الإعدادات. [بناء APK وتوقيعه](android/BUILD.md) · [اختبارات الهاتف](android/TEST_REPORT.md).
+
+### تنزيل Android 1.1.0
+
+- [تنزيل APK للإصدارات 64 بت](releases/v1.1.0/REDOUANE-EL-MOUKHTATIFI-1.1.0-android.2_10.apk)
+- [تحقق SHA-256](releases/v1.1.0/SHA256SUMS.txt)
+- الإصدار: `1.1.0-android.2`
+- رمز الإصدار: `11002`
+
+## المطوّر والمؤسس
+
+**ريدوان المختاطيفي (Redouane El Moukhtatifi)** مؤسس ومطوّر المشروع. صمّم وبنى التطبيق ليجمع التخطيط والأدوات والملفات والذاكرة في تجربة عربية قابلة للمراجعة، مع الفصل بين اقتراح النموذج والإذن والتنفيذ. يلتزم المشروع بتشغيل قدر الإمكان على الجهاز، وعدم إرسال محتوى إلى مزوّد سحابي إلا بإقرار صريح.
 
 ## 1. التشغيل المحلي على الحاسوب
 

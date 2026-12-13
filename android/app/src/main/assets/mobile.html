@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>REDOUANE EL MOUKHTATIFI</title>
+    <link rel="icon" href="/static/assets/brand.svg" type="image/svg+xml" />
+    <link rel="preload" href="/static/assets/noto-sans-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/static/base.css" />
+    <link rel="stylesheet" href="/static/chat.css" />
+    <link rel="stylesheet" href="/static/pages.css" />
+    <link rel="stylesheet" href="/static/library.css" />
+    <link rel="stylesheet" href="/static/android.css" />
+    <script src="/static/compat.js" defer></script>
+    <script type="module" src="/static/boot.js"></script>
+  </head>
+  <body>
+    <div id="startup">
+      <div class="launch-mark"><img src="/static/assets/brand.svg" width="70" height="70" alt="" /></div>
+      <b dir="ltr">REDOUANE EL MOUKHTATIFI</b>
+      <span class="loader" role="progressbar" aria-label="تهيئة الوكيل"></span>
+      <small id="launch-caption">جارٍ تجهيز مساحة العمل على هاتفك…</small>
+      <small class="signature" dir="ltr">© 2027 Redouane El Moukhtatifi</small>
+    </div>
+    <div id="app" hidden>
+      <button data-do="sidebar" id="shade" aria-label="إغلاق القائمة"></button>
+      <aside id="sidebar" aria-label="القائمة الرئيسية"></aside>
+      <main id="main">
+        <header id="topbar"></header>
+        <div id="surface"></div>
+      </main>
+    </div>
+    <div id="popup" role="menu" hidden></div>
+    <dialog id="modal"></dialog>
+    <dialog id="confirm"></dialog>
+    <div id="notifications" aria-live="polite"></div>
+    <input type="file" hidden id="attachment-picker" />
+    <input type="file" hidden id="backup-picker" accept="application/json" />
+  </body>
+</html>

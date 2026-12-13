@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">REDOUANE EL MOUKHTATIFI</string>
+    <string name="light_header">المحادثة</string>
+    <string name="light_subtitle">الوضع الخفيف</string>
+    <string name="open_full">الواجهة الكاملة</string>
+    <string name="greeting">كيف أقدر نعاونك؟</string>
+    <string name="light_hint">جرّب أدوات الوكيل هنا. لتنزيل نموذج على هاتفك بلا مفتاح والوصول إلى المكتبة والملفّات والإعدادات، حدّث Android System WebView وافتح الواجهة الكاملة.</string>
+    <string name="fallback_hint">تعذّر عرض الواجهة الكاملة. يمكنك استخدام الوكيل هنا، أو تحديث Android System WebView ثم إعادة المحاولة.</string>
+    <string name="example">احسب 12 × 8</string>
+    <string name="summary">تلخيص نصّ</string>
+    <string name="summary_prefix">"لخص "</string>
+    <string name="task_list">اعرض المهام</string>
+    <string name="credit" translatable="false">© 2027 Redouane El Moukhtatifi</string>
+    <string name="preparing">جارٍ تشغيل الوكيل… قد يستغرق أول طلب وقتًا أطول.</string>
+    <string name="message_hint">اكتب رسالتك هنا…</string>
+    <string name="send">إرسال</string>
+    <string name="approve">السماح مرة واحدة</string>
+    <string name="decline">رفض</string>
+    <string name="review">راجع تفاصيل العملية التالية قبل الموافقة. لا توافق على إجراء لا تفهمه.</string>
+    <string name="review_network">سيُرسل المحتوى التالي خارج التطبيق. راجع العنوان والبيانات قبل الموافقة.</string>
+    <string name="need_model">للدردشة الحرّة بلا مفتاح، نزّل نموذجًا من مكتبة النماذج في الواجهة الكاملة، أو جرّب «احسب 12 × 8» هنا.</string>
+    <string name="denied">لم تُنفّذ الخطوة التي رفضتها.</string>
+    <string name="expression">تحقّق من العملية الحسابية. مثال: (12 + 3) × 4</string>
+    <string name="error_code">تعذّر إكمال الطلب (%1$s). راجع المدخلات أو افتح الواجهة الكاملة.</string>
+    <string name="engine_error">تعذّر بدء المحرّك. تأكّد من توفّر مساحة تخزين ثم أعد فتح التطبيق.</string>
+    <string name="answer">ردّ الوكيل</string>
+    <string name="user_label">أنت</string>
+    <color name="logo_back">#FFFFFF</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#181926</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:colorAccent">#6049EE</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

@@ -1,0 +1,69 @@
+plugins {
+    id 'com.android.application'
+    id 'com.chaquo.python'
+}
+
+android {
+    namespace 'com.redouane.elmoukhtatifi'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.redouane.elmoukhtatifi'
+        minSdk 26
+        targetSdk 36
+        versionCode 11002
+        versionName '1.1.0-android.2'
+        ndk { abiFilters 'arm64-v8a', 'x86_64' }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDir '../../agent/web'
+    sourceSets.main.jniLibs.srcDir rootProject.layout.buildDirectory.dir('model-libs')
+    buildTypes {
+        debug { applicationIdSuffix '.debug' }
+        release { minifyEnabled false; debuggable false }
+    }
+    packaging { jniLibs { useLegacyPackaging = true } }
+    lint { checkReleaseBuilds true; abortOnError true }
+}
+
+// Fetch only verified, pinned wheels. The Android native wheels are not Linux wheels.
+def pythonBin = providers.environmentVariable('REM_BUILD_PYTHON').getOrElse('python3.13')
+def nativeDir = rootProject.layout.buildDirectory.dir('model-libs')
+def modelEngine = tasks.register('buildModelEngine', Exec) {
+    inputs.files(rootProject.fileTree('native') { include '*.py', '*.cpp', 'CMakeLists.txt' })
+    outputs.files(['arm64-v8a','x86_64'].collect { abi -> nativeDir.get().file(abi + '/librem_infer.so') })
+    commandLine pythonBin, rootProject.file('native/build_engine.py')
+}
+tasks.named('preBuild').configure { dependsOn(modelEngine) }
+
+def wheelDir = rootProject.layout.buildDirectory.dir('wheels')
+def fetchWheels = tasks.register('fetchPythonWheels', Exec) {
+    inputs.files(rootProject.file('wheels.lock'), rootProject.file('wheels.py'))
+    outputs.dir(wheelDir)
+    commandLine pythonBin, rootProject.file('wheels.py')
+}
+tasks.configureEach {
+    if (name.startsWith('install') && name.endsWith('PythonRequirements')) {
+        dependsOn(fetchWheels)
+    }
+}
+chaquopy {
+    defaultConfig {
+        version = '3.13'
+        buildPython pythonBin
+        pip {
+            options '--no-index', '--no-deps', '--only-binary=:all:', '--find-links', wheelDir.get().asFile.absolutePath
+            install '-r', rootProject.file('requirements.txt').absolutePath
+        }
+        pyc { src = true; pip = true }
+    }
+    sourceSets {
+        main {
+            srcDir '../../'
+            include 'agent/**/*.py', 'rem_mobile.py', 'rem_download.py', 'rem_infer.py', 'rem_catalog.py'
+            exclude 'agent/__main__.py'
+        }
+    }
+}

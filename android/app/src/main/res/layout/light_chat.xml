@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This is a native, provider-independent route to the same running agent. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:layoutDirection="rtl"
+    android:background="#FCFCFF" android:paddingStart="16dp" android:paddingEnd="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="68dp" android:gravity="center_vertical">
+        <ImageView android:layout_width="54dp" android:layout_height="54dp"
+            android:src="@drawable/mark" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/light_header" android:textSize="16sp" android:textStyle="bold" android:textColor="#22213C" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/light_subtitle" android:textSize="12sp" android:textColor="#5749BD" />
+        </LinearLayout>
+        <Button android:id="@+id/open_full" android:layout_width="wrap_content" android:layout_height="48dp"
+            android:paddingStart="13dp" android:paddingEnd="13dp" android:textSize="13sp" android:textColor="#5140D3"
+            android:text="@string/open_full" />
+    </LinearLayout>
+    <ScrollView android:id="@+id/light_scroll" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true" android:overScrollMode="ifContentScrolls">
+        <LinearLayout android:id="@+id/light_feed" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center_vertical" android:paddingTop="8dp" android:paddingBottom="8dp">
+            <LinearLayout android:id="@+id/welcome" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="108dp" android:layout_height="108dp"
+                    android:src="@drawable/mark" android:importantForAccessibility="no" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+                    android:text="@string/app_name" android:textDirection="ltr" android:textSize="14sp"
+                    android:textStyle="bold" android:letterSpacing="0.04" android:textColor="#3F328F" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+                    android:layout_marginTop="13dp" android:text="@string/greeting" android:textSize="25sp"
+                    android:textStyle="bold" android:textColor="#201E35" />
+                <TextView android:id="@+id/open_hint" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:padding="10dp" android:text="@string/light_hint" android:textSize="14sp"
+                    android:lineSpacingExtra="4dp" android:textColor="#625E77" />
+                <Button android:id="@+id/example" android:layout_width="match_parent" android:layout_height="54dp"
+                    android:layout_marginTop="10dp" android:text="@string/example" android:textColor="#4733BD" android:textSize="16sp"
+                    android:textStyle="bold" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+                    <Button android:id="@+id/summary" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1"
+                        android:text="@string/summary" android:textSize="14sp" android:textColor="#206A63" android:layout_marginEnd="5dp" />
+                    <Button android:id="@+id/task_list" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1"
+                        android:text="@string/task_list" android:textSize="14sp" android:textColor="#2C5092" android:layout_marginStart="5dp" />
+                </LinearLayout>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+                    android:layout_marginTop="20dp" android:text="@string/credit" android:textDirection="ltr" android:textSize="12sp"
+                    android:textColor="#625E77" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:id="@+id/progress_box" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="10dp" android:gravity="center_vertical" android:visibility="gone">
+        <ProgressBar android:layout_width="20dp" android:layout_height="20dp" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:text="@string/preparing" android:layout_marginStart="12dp" android:textSize="14sp" android:textColor="#584CC9" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/input_box" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="8dp" android:gravity="center_vertical" android:layout_marginTop="6dp" android:layout_marginBottom="12dp">
+        <EditText android:id="@+id/light_message" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:importantForAutofill="no" android:minHeight="48dp" android:padding="8dp" android:hint="@string/message_hint"
+            android:gravity="center_vertical|start" android:textSize="16sp" android:inputType="textMultiLine|textCapSentences"
+            android:textColor="#26223A" android:textColorHint="#696580" android:maxLength="16000" android:maxLines="5"
+            android:background="@android:color/transparent" />
+        <Button android:id="@+id/light_send" android:layout_width="72dp" android:layout_height="48dp"
+            android:text="@string/send" android:textSize="15sp" android:textColor="#FFFFFF" />
+    </LinearLayout>
+</LinearLayout>

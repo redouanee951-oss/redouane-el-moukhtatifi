@@ -1,0 +1,13 @@
+**
+!pyproject.toml
+!README.md
+!LICENSE
+!THIRD_PARTY.md
+!agent/
+!agent/**
+**/.env*
+**/*.key
+**/*.enc
+**/*.sqlite*
+**/__pycache__/
+**/*.pyc

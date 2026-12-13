@@ -1,0 +1,18 @@
+REDOUANE EL MOUKHTATIFI · Android
+Copyright (c) 2027 Redouane El Moukhtatifi. MIT, see Project.txt.
+
+Runtime: Chaquopy 17.2.0 (MIT, Chaquopy.txt) and CPython 3.13.16 (PSF, CPython.txt).
+This build embeds the Android Python distribution; the application's Python modules
+are compiled to bytecode; neither the Python sources nor the dependencies are a
+language model. SQLite is in the public domain.
+
+Includes software developed by the OpenSSL Project for use in the OpenSSL Toolkit
+(https://www.openssl.org/), licensed under Apache License 2.0. See Apache-2.0.txt.
+For libffi attribution, see libffi.txt. The Android platform supplies other OS libraries.
+
+The Python wheels in chaquopy/requirements-common.imy include their original notices
+under each .dist-info/licenses directory; bootstrap.imy includes its own license files.
+certifi contains the Mozilla CA collection, https://github.com/certifi/python-certifi
+under the Mozilla Public License 2.0. See the bundled certifi license and cacert.pem.
+Icon and font notices: assets/lucide-license.txt, assets/inter-OFL.txt,
+assets/noto-sans-arabic-OFL.txt, relative to this APK's assets directory.
