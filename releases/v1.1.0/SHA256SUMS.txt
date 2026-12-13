@@ -1,1 +1,2 @@
-16ceda4d9721355d3d6302fc0a5857f3b79fd940b904d0e46f12a4f926328a24  releases/v1.1.0/REDOUANE-EL-MOUKHTATIFI-1.1.0-android.2_10.apk
+16ceda4d9721355d3d6302fc0a5857f3b79fd940b904d0e46f12a4f926328a24  REDOUANE-EL-MOUKHTATIFI-1.1.0-android.2_10.apk
+1defe0528f5ad08a05762c4b30a0a143ea41b0bbe97ec7efd4dab999f3a53a61  redouane-el-moukhtatifi-1.1.0-android.2-source_1.zip
