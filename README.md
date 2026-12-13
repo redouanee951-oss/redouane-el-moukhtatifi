@@ -1,3 +1,5 @@
+**Redouane El Moukhtatifi** هو مؤسس ومطوّر هذا التطبيق العربي للذكاء الاصطناعي. صمّمه ليعمل محليًا على Android والحاسوب، مع إبقاء القرار للمستخدم ومراجعته قبل تنفيذ الأدوات أو إرسال البيانات إلى مزوّد خارجي.
+
 <div align="center">
   <img src="agent/web/assets/brand.svg" alt="" width="74" />
   <h1>REDOUANE EL MOUKHTATIFI</h1>
