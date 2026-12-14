@@ -16,6 +16,10 @@
 
 [دليل الاستخدام](docs/USER_GUIDE.md) · [الهندسة والتوسعة](docs/ARCHITECTURE.md) · [مرجع API](docs/API.md) · [الاختبارات الفعلية](docs/TEST_REPORT.md) · [النشر وGitHub](docs/DEPLOYMENT.md) · [الأمان](SECURITY.md)
 
+### جرّب التطبيق مباشرة
+
+[افتح النسخة العامة](https://redouane-el-moukhtatifi-pwa.onrender.com) من المتصفح. على iPhone أو iPad افتح الرابط في Safari، ثم اختر **مشاركة ← إضافة إلى الشاشة الرئيسية**. المعاينة عامة ومحدودة؛ لا تدخل فيها أسرارًا أو بيانات شخصية.
+
 ### تطبيق Android
 
 توجد [نسخة Android مستقلة](android/README.md) تشغّل محرّك الوكيل وSQLite على الهاتف نفسه دون تشغيل خادم حاسوب. تدعم Android 8.0 فأحدث بنظام 64 بت (`arm64-v8a` و`x86_64`). لا تتضمن نموذجًا لغويًا أو مفتاح API. للمحادثة الحرّة اربط مزوّدك في الإعدادات. [بناء APK وتوقيعه](android/BUILD.md) · [اختبارات الهاتف](android/TEST_REPORT.md).
@@ -24,7 +28,7 @@
 
 يمكن تثبيت واجهة المشروع كتطبيق ويب PWA من Safari عبر **مشاركة ← إضافة إلى الشاشة الرئيسية**. يتطلب ذلك خادمًا مستضافًا بعنوان HTTPS؛ تنزيل المصدر من GitHub وحده لا يشغّل التطبيق على الإنترنت. ملفات الواجهة الثابتة تعمل جزئيًا دون اتصال، أما المحادثات والبيانات فتحتاج اتصالًا بخادمك. هذه ليست نسخة App Store. راجع [تعليمات النشر والتثبيت على iPhone](docs/DEPLOYMENT.md#تثبيت-التطبيق-على-iphone).
 
-لنشر معاينة عامة محدودة على Render، استخدم [زر النشر](https://render.com/deploy?repo=https://github.com/redouanee951-oss/redouane-el-moukhtatifi). المعاينة بلا نموذج أو مفاتيح API، وبياناتها مؤقتة؛ لا تضع فيها معلومات خاصة.
+النسخة العامة المحدودة منشورة على [Render](https://redouane-el-moukhtatifi-pwa.onrender.com). لاستخدامها على iPhone أو iPad، افتحها عبر Safari واختر **مشاركة ← إضافة إلى الشاشة الرئيسية**. المعاينة بلا نموذج أو مفاتيح API وبياناتها مؤقتة؛ لا تضع فيها معلومات خاصة. لإعادة إنشاء الخدمة في حسابك، استخدم [زر النشر](https://render.com/deploy?repo=https://github.com/redouanee951-oss/redouane-el-moukhtatifi).
 
 ### تنزيل Android 1.1.0
 

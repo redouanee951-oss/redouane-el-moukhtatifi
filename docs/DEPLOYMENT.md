@@ -54,7 +54,7 @@ python -c "import secrets; print(secrets.token_urlsafe(32))"
 
 #### معاينة عامة محدودة على Render
 
-يمكن إنشاء خادم معاينة عام من [زر النشر إلى Render](https://render.com/deploy?repo=https://github.com/redouanee951-oss/redouane-el-moukhtatifi)، مع الإعدادات الموجودة في `render.yaml`. سيطلب Render تسجيل الدخول وربط مستودع GitHub والموافقة على إنشاء خدمة؛ بعد اكتمال النشر يعطيك عنوان HTTPS خاصًا بالخدمة. افتح العنوان في Safari ثم اختر **مشاركة ← إضافة إلى الشاشة الرئيسية**.
+المعاينة منشورة على [redouane-el-moukhtatifi-pwa.onrender.com](https://redouane-el-moukhtatifi-pwa.onrender.com)، ويمكن فتحها مباشرة أو تثبيتها من Safari عبر **مشاركة ← إضافة إلى الشاشة الرئيسية**. إذا أردت إنشاء نسخة مستقلة في حساب Render آخر، استخدم [زر النشر](https://render.com/deploy?repo=https://github.com/redouanee951-oss/redouane-el-moukhtatifi) وإعدادات `render.yaml`.
 
 هذه **معاينة عامة وليست خدمة إنتاج**: وضعها بلا مفاتيح أو نموذج أوامر سحابية، لا تشغّل شيفرات المستخدم، وتستعمل نظام ملفات مؤقتًا قد يُمسح عند إعادة التشغيل أو إعادة النشر. جلسات الزوار معزولة لكن لا تضع فيها أسرارًا أو بيانات شخصية. الخدمة المجانية قد تنام عند عدم الاستخدام. استخدم استضافة خاصة بقرص دائم وتسجيل دخول قبل حفظ بيانات حقيقية أو تفعيل مزوّد مدفوع.
 
