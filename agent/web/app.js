@@ -34,6 +34,12 @@ import './pages.js';
 import './library.js';
 import './center.js';
 
+if ('serviceWorker' in navigator) {
+  void navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch((error) => {
+    console.warn('Service worker registration failed', error);
+  });
+}
+
 const sections = {
   chat: ['message-square-text', 'المحادثة'],
   tasks: ['square-check-big', 'المهام'],

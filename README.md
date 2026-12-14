@@ -20,6 +20,10 @@
 
 توجد [نسخة Android مستقلة](android/README.md) تشغّل محرّك الوكيل وSQLite على الهاتف نفسه دون تشغيل خادم حاسوب. تدعم Android 8.0 فأحدث بنظام 64 بت (`arm64-v8a` و`x86_64`). لا تتضمن نموذجًا لغويًا أو مفتاح API. للمحادثة الحرّة اربط مزوّدك في الإعدادات. [بناء APK وتوقيعه](android/BUILD.md) · [اختبارات الهاتف](android/TEST_REPORT.md).
 
+### iPhone وiPad
+
+يمكن تثبيت واجهة المشروع كتطبيق ويب PWA من Safari عبر **مشاركة ← إضافة إلى الشاشة الرئيسية**. يتطلب ذلك خادمًا مستضافًا بعنوان HTTPS؛ تنزيل المصدر من GitHub وحده لا يشغّل التطبيق على الإنترنت. ملفات الواجهة الثابتة تعمل جزئيًا دون اتصال، أما المحادثات والبيانات فتحتاج اتصالًا بخادمك. هذه ليست نسخة App Store. راجع [تعليمات النشر والتثبيت على iPhone](docs/DEPLOYMENT.md#تثبيت-التطبيق-على-iphone).
+
 ### تنزيل Android 1.1.0
 
 - [تنزيل APK للإصدارات 64 بت](https://github.com/redouanee951-oss/redouane-el-moukhtatifi/raw/refs/heads/main/releases/v1.1.0/REDOUANE-EL-MOUKHTATIFI-1.1.0-android.2_10.apk)

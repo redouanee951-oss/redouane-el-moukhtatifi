@@ -15,6 +15,17 @@ def test_frontend_and_headers(client):
     index = client.get("/")
     assert index.status_code == 200 and "REDOUANE EL MOUKHTATIFI" in index.text
     assert "default-src 'self'" in index.headers["content-security-policy"]
+    assert 'rel="manifest" href="/manifest.webmanifest"' in index.text
+    assert 'rel="apple-touch-icon"' in index.text
+    manifest = client.get("/manifest.webmanifest")
+    assert manifest.status_code == 200
+    assert manifest.headers["content-type"].startswith("application/manifest+json")
+    assert manifest.json()["display"] == "standalone"
+    worker = client.get("/sw.js")
+    assert worker.status_code == 200
+    assert worker.headers["service-worker-allowed"] == "/"
+    assert "/api/" in worker.text
+    assert client.get("/static/assets/apple-touch-icon.png").status_code == 200
     for path in ["app.js", "base.css", "assets/brand.svg", "assets/orb.webp", "assets/icons.svg"]:
         assert client.get("/static/" + path).status_code == 200
     assert client.get("/api/state").headers["cache-control"] == "no-store"

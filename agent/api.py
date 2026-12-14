@@ -611,5 +611,21 @@ def create_app(
         async def home():
             return FileResponse(WEB / "index.html", headers={"Cache-Control": "no-cache"})
 
+        @app.get("/manifest.webmanifest")
+        async def web_manifest():
+            return FileResponse(
+                WEB / "manifest.webmanifest",
+                media_type="application/manifest+json",
+                headers={"Cache-Control": "no-cache"},
+            )
+
+        @app.get("/sw.js")
+        async def service_worker():
+            return FileResponse(
+                WEB / "sw.js",
+                media_type="application/javascript",
+                headers={"Cache-Control": "no-cache", "Service-Worker-Allowed": "/"},
+            )
+
         app.mount("/static", StaticFiles(directory=WEB), name="static")
     return app
