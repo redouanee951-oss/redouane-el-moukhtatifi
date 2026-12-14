@@ -24,6 +24,8 @@
 
 يمكن تثبيت واجهة المشروع كتطبيق ويب PWA من Safari عبر **مشاركة ← إضافة إلى الشاشة الرئيسية**. يتطلب ذلك خادمًا مستضافًا بعنوان HTTPS؛ تنزيل المصدر من GitHub وحده لا يشغّل التطبيق على الإنترنت. ملفات الواجهة الثابتة تعمل جزئيًا دون اتصال، أما المحادثات والبيانات فتحتاج اتصالًا بخادمك. هذه ليست نسخة App Store. راجع [تعليمات النشر والتثبيت على iPhone](docs/DEPLOYMENT.md#تثبيت-التطبيق-على-iphone).
 
+لنشر معاينة عامة محدودة على Render، استخدم [زر النشر](https://render.com/deploy?repo=https://github.com/redouanee951-oss/redouane-el-moukhtatifi). المعاينة بلا نموذج أو مفاتيح API، وبياناتها مؤقتة؛ لا تضع فيها معلومات خاصة.
+
 ### تنزيل Android 1.1.0
 
 - [تنزيل APK للإصدارات 64 بت](https://github.com/redouanee951-oss/redouane-el-moukhtatifi/raw/refs/heads/main/releases/v1.1.0/REDOUANE-EL-MOUKHTATIFI-1.1.0-android.2_10.apk)

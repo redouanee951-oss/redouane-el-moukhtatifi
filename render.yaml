@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: redouane-el-moukhtatifi-pwa
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: REM_HOST
+        value: 0.0.0.0
+      - key: REM_PORT
+        value: "10000"
+      - key: REM_DATA_DIR
+        value: /data
+      - key: REM_DEMO
+        value: "true"
+      - key: REM_PROVIDER
+        value: offline
+      - key: REM_ENABLE_SANDBOX
+        value: "false"
+      - key: REM_REQUESTS_PER_MINUTE
+        value: "60"
+      - key: REM_PUBLIC_APIS
+        value: "{}"
